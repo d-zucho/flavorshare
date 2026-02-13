@@ -9,11 +9,21 @@ export type TCategory = {
   link: string
 }
 
+export enum Category {
+  Breakfast = 'Breakfast',
+  Lunch = 'Lunch',
+  Dinner = 'Dinner',
+  Dessert = 'Dessert',
+  Healthy = 'Healthy',
+  Snacks = 'Snacks',
+}
+
 export type TTrendingRecipe = {
   title: string
   description: string
   imageUrl: string
   link: string
   time: string
-  rating: number
+  category: Category // add from enuum
+  difficulty: 'Easy' | 'Medium' | 'Hard'
 }

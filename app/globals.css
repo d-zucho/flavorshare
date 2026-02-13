@@ -2,6 +2,9 @@
 @import 'tw-animate-css';
 
 @custom-variant dark (&:is(.dark *));
+section {
+  overflow-x: hidden;
+}
 
 @theme inline {
   --color-background: var(--background);
@@ -61,6 +64,7 @@
   --font-inter: 'Inter', sans-serif;
   --radius: 0.625rem;
   --background: #f5f5f0;
+
   --title: #111827;
   --nav-link: #374151;
   --text: #4b5563;
