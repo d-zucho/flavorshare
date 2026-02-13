@@ -16,6 +16,7 @@ export enum Category {
   Dessert = 'Dessert',
   Healthy = 'Healthy',
   Snacks = 'Snacks',
+  Bakery = 'Bakery',
 }
 
 export type TTrendingRecipe = {

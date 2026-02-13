@@ -1,13 +1,15 @@
 import MaxWidthWrapper from '@/components/MaxWidthWrapper'
 import RecipeCard from '@/components/RecipeCard'
+import { buttonVariants } from '@/components/ui/button'
 import { TRENDING_RECIPES } from '@/constants'
+import Link from 'next/link'
 
 const TrendingSection = () => {
   return (
     <section className='py-32 w-full max-w-full overflow-x-hidden'>
       <MaxWidthWrapper>
         <div>
-          <div className='w-full flex flex-col justify-center items-center gap-4'>
+          <div className='w-full flex flex-col justify-center items-center gap-4 mb-12'>
             <span className='uppercase tracking-widest font-bold text-sm text-primary bg-primary-light w-fit px-4 py-1 rounded-full mx-auto'>
               Featured This Week
             </span>
@@ -21,6 +23,17 @@ const TrendingSection = () => {
             {TRENDING_RECIPES.map((recipe, index) => (
               <RecipeCard key={index} {...recipe} />
             ))}
+          </div>
+          <div className='w-fit mx-auto'>
+            <Link
+              href={'/'}
+              className={buttonVariants({
+                variant: 'default',
+                className: 'mt-12 mx-auto',
+              })}
+            >
+              View All Recipes
+            </Link>
           </div>
         </div>
       </MaxWidthWrapper>

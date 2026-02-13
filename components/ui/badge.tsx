@@ -24,6 +24,7 @@ const badgeVariants = cva(
         Lunch: 'bg-orange-500 text-white',
         Dessert: 'bg-pink-500 text-white',
         Snacks: 'bg-purple-500 text-white',
+        Bakery: 'bg-yellow-500 text-white',
       },
     },
     defaultVariants: {
