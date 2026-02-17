@@ -1,3 +1,6 @@
+import { TablerIcon } from '@tabler/icons-react'
+import { LucideIcon } from 'lucide-react'
+
 export type TNavLink = {
   label: string
   href: string
@@ -28,4 +31,10 @@ export type TTrendingRecipe = {
   time: string
   category: Category // add from enuum
   difficulty: 'Easy' | 'Medium' | 'Hard'
+}
+
+export type TWhyUsFeature = {
+  title: string
+  description: string
+  icon: LucideIcon | TablerIcon
 }

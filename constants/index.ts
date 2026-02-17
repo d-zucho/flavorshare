@@ -1,3 +1,13 @@
+import {
+  Book,
+  Clock,
+  Filter,
+  icons,
+  ListChecks,
+  LucideIcon,
+  ScanBarcode,
+  Users2Icon,
+} from 'lucide-react'
 import { Category, TCategory, TNavLink, TTrendingRecipe } from './../lib/types'
 export const NAV_LINKS: TNavLink[] = [
   { href: '/', label: 'Home' },
@@ -112,5 +122,47 @@ export const CATEGORIES: TCategory[] = [
     imageUrl: '/icons/snacks.svg',
     link: '/categories/snacks',
     bg: '#a855f7',
+  },
+]
+import Users from '/icons/users.svg'
+import { title } from 'process'
+import { IconUsersGroup } from '@tabler/icons-react'
+
+export const WHY_US_FEATURES = [
+  {
+    title: 'Personal Cookbook',
+    description:
+      'Save your favorite recipes, create collections, and access your personal cookbook anytime, anywhere.',
+    icon: Book,
+  },
+  {
+    title: 'Community Reviews',
+    description:
+      'Read honest reviews and ratings from real home cooks. Share your own experiences and tips.',
+    icon: IconUsersGroup,
+  },
+  {
+    title: 'Smart Shopping Lists',
+    description:
+      'Automatically create shopping lists from any recipe you see. Organize ingredients and plan your grocery trips with ease.',
+    icon: ListChecks,
+  },
+  {
+    title: 'Step-by-Step Timers',
+    description:
+      'Built-in cooking timers for each step. Never overcook or undercook your meals again.',
+    icon: Clock,
+  },
+  {
+    title: 'Scan from Home',
+    description:
+      'Running Low on Ingredients? Use our mobile app to scan your pantry and get recipe suggestions based on what you have at home.',
+    icon: ScanBarcode,
+  },
+  {
+    title: 'Dietary Filters',
+    description:
+      'Easily filter recipes by dietary preferences like vegan, gluten-free, keto, and more. Find meals that fit your lifestyle.',
+    icon: Filter,
   },
 ]
