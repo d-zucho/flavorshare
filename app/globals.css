@@ -12,6 +12,16 @@ section {
   --color-title: var(--title);
   --color-text: var(--text);
   --color-nav-link: var(--nav-link);
+  --color-salad: var(--salad);
+  --color-bakery: var(--bakery);
+  --color-spice: var(--spice);
+  --color-breakfast: var(--spice);
+  --color-lunch: var(--trending);
+  --color-dinner: var(--bakery);
+  --color-desert: var(--desert);
+  --color-trending: var(--trending);
+  --color-healthy: var(--healthy);
+  --color-snacks: var(--snacks);
   --font-inter: var(--font-inter);
 
   --color-sidebar-ring: var(--sidebar-ring);
@@ -51,13 +61,6 @@ section {
   --radius-2xl: calc(var(--radius) + 8px);
   --radius-3xl: calc(var(--radius) + 12px);
   --radius-4xl: calc(var(--radius) + 16px);
-  --color-tag-salad: var(--tag-salad);
-  --color-tag-bakery: var(--tag-bakery);
-  --color-tag-spice: var(--tag-spice);
-  --color-tag-desert: var(--tag-desert);
-  --color-tag-trending: var(--tag-trending);
-  --color-tag-healthy: var(--tag-healthy);
-  --color-tag-snacks: var(--tag-snacks);
 }
 
 :root {
@@ -99,13 +102,13 @@ section {
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
-  --tag-healthy: #22c55e;
-  --tag-trending: #ff6b35;
-  --tag-desert: #ec4899;
-  --tag-spice: #ef4444;
-  --tag-bakery: #d97706;
-  --tag-salad: #22c55e;
-  --tag-snacks: #a855f7;
+  --healthy: #22c55e;
+  --trending: #ff6b35;
+  --desert: #ec4899;
+  --spice: #ef4444;
+  --bakery: #d97706;
+  --salad: #22c55e;
+  --snacks: #a855f7;
 }
 
 body {

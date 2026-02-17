@@ -7,6 +7,7 @@ export type TCategory = {
   name: string
   imageUrl: string
   link: string
+  bg: string
 }
 
 export enum Category {

@@ -6,7 +6,7 @@ import HeroStats from './HeroStats'
 
 const Hero = () => {
   return (
-    <section className='my-2 bg-linear-to-b from-background to-white mt-20'>
+    <section className='my-2 bg-linear-to-b from-background to-white pt-20 pb-24'>
       <MaxWidthWrapper>
         {/* Flex Wrapper */}
         <div className='flex flex-col lg:flex-row justify-between gap-10'>

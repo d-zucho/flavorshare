@@ -49,8 +49,10 @@ const RecipeCard = ({
         </Badge>
       </CardHeader>
       <div className='px-5'>
-        <CardTitle className='text-xl font-bold'>{title}</CardTitle>
-        <CardDescription className='mt-2'>{description}</CardDescription>
+        <CardTitle className='text-lg font-bold'>{title}</CardTitle>
+        <CardDescription className='mt-2 line-clamp-2'>
+          {description}
+        </CardDescription>
         <CardAction className='mt-4'>
           <Link
             className={buttonVariants({
@@ -65,7 +67,7 @@ const RecipeCard = ({
           </Link>
         </CardAction>
       </div>
-      <CardFooter className='space-x-6'>
+      <CardFooter className='space-x-6 mt-auto'>
         <div className='flex gap-2 items-center'>
           <Clock size={12} className='text-muted-foreground' />
           <span className='text-xs text-muted-foreground'>{time}</span>

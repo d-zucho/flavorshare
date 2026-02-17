@@ -1,4 +1,4 @@
-import { Category, TNavLink, TTrendingRecipe } from './../lib/types'
+import { Category, TCategory, TNavLink, TTrendingRecipe } from './../lib/types'
 export const NAV_LINKS: TNavLink[] = [
   { href: '/', label: 'Home' },
   { href: '/explore', label: 'Explore' },
@@ -73,5 +73,44 @@ export const TRENDING_RECIPES: TTrendingRecipe[] = [
     time: '15 min',
     category: Category.Healthy,
     difficulty: 'Easy',
+  },
+]
+
+export const CATEGORIES: TCategory[] = [
+  {
+    name: 'Breakfast',
+    imageUrl: '/icons/breakfast.svg',
+    link: '/categories/breakfast',
+    bg: '#ef4444',
+  },
+  {
+    name: 'Lunch',
+    imageUrl: '/icons/lunch.svg',
+    link: '/categories/lunch',
+    bg: '#ff6b35',
+  },
+  {
+    name: 'Dinner',
+    imageUrl: '/icons/dinner.svg',
+    link: '/categories/dinner',
+    bg: '#d97706',
+  },
+  {
+    name: 'Dessert',
+    imageUrl: '/icons/dessert.svg',
+    link: '/categories/dessert',
+    bg: '#ec4899',
+  },
+  {
+    name: 'Healthy',
+    imageUrl: '/icons/healthy.svg',
+    link: '/categories/healthy',
+    bg: '#22c55e',
+  },
+  {
+    name: 'Snacks',
+    imageUrl: '/icons/snacks.svg',
+    link: '/categories/snacks',
+    bg: '#a855f7',
   },
 ]
